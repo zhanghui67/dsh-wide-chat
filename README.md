@@ -21,16 +21,18 @@
 
 ## 安装
 
-本插件是本地 bundle，通过当前 profile 的 Loader 注册。
+本插件是一个 bundle，通过当前 profile 的 Loader 注册。
 
-### 通过插件页安装
+### 从 GitHub 安装（推荐）
 
 1. 打开侧边栏的「插件」。
 2. 点「添加插件」旁的箭头，选「安装第三方插件」。
-3. 填入本目录的绝对路径（例如 `/path/to/dsh-wide-chat`，换成实际路径），按提示完成安装。
+3. 填入 `github:zhanghui67/dsh-wide-chat` 或 `https://github.com/zhanghui67/dsh-wide-chat`，按提示完成安装。
 4. 在「已安装插件」里启用「全宽对话」。
 
-### 手动安装（开发用）
+安装后插件位于当前 profile 的 `node_modules` 下，与其它插件一致，不依赖本源码目录。更新时在插件页对该 bundle 执行更新，或移除后重新安装。
+
+### 本地目录（开发用）
 
 在 profile 目录执行（把 `/path/to/dsh-wide-chat` 换成实际路径）：
 
