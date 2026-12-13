@@ -2,6 +2,7 @@
   "name": "@local/wide-chat",
   "version": "1.2.0",
   "private": true,
+  "license": "MIT",
   "type": "module",
   "description": "Sets the conversation to a manual 60%-100% width, adjustable on the plugin page.",
   "exports": {

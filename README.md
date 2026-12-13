@@ -101,6 +101,7 @@ dsh-wide-chat/
 ├── docs/
 │   └── DETAIL.md       插件详情页文档
 ├── icon.svg            插件图标
+├── LICENSE             MIT 许可
 ├── package.json        包清单、dsh.bundle / dsh.client 声明、依赖
 ├── pnpm-lock.yaml      依赖锁定
 └── README.md           本文档
@@ -130,3 +131,7 @@ dsh-wide-chat/
 - 1.2.0：宽度控件从对话状态栏移到插件页面；移除浏览器 localStorage 回退。
 - 1.1.0：新增 60%～100% 手动调节与 volatile 配置持久化。
 - 1.0.0：固定 100% 全宽的样式注入。
+
+## 许可
+
+本项目基于 [MIT 许可](LICENSE) 发布。
