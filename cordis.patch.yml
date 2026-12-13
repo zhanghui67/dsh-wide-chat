@@ -1,0 +1,3 @@
+- insert:
+    - id: wide-chat
+      name: '@local/wide-chat'

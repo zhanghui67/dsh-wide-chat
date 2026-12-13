@@ -1,0 +1,7 @@
+{
+  "meta": {
+    "title": "Wide chat",
+    "description": "Sets the conversation to a manual 60%–100% width, with the composer and dock cards following; adjust the slider or type a percentage on the plugin's page.",
+    "detail": "docs/DETAIL.md"
+  }
+}
